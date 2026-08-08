@@ -28,8 +28,8 @@
   "window": {
     "width": 851,
     "height": 881,
-    "x": 855,
-    "y": 750,
+    "x": 592,
+    "y": 196,
     "maximized": true
   },
   "project_table_column_widths": {
@@ -69,7 +69,7 @@
           "csv.primary_key"
         ]
       },
-      "last_opened": "2026-08-08 15:43:08",
+      "last_opened": "2026-08-08 21:39:34",
       "visible_columns": [
         "wsh.owner_tags",
         "csv.best_extractor",
@@ -186,7 +186,7 @@
           "e6.title_discover"
         ]
       },
-      "last_opened": "2026-08-07 18:18:15",
+      "last_opened": "2026-08-08 21:37:22",
       "visible_columns": [
         "wsh.owner_tags",
         "wsh.owner_comments",
